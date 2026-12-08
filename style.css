@@ -1,0 +1,28 @@
+:root { --sea: #1D5FA6; --sun: #FFC83D; --wash: #FFF9F0; --ink: #23262F; --terra: #B5472F; --line: #E6DFD3; --muted: #5F6470; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; color: var(--ink); background: var(--wash); }
+a { color: var(--sea); }
+header { background: var(--sea); color: #fff; padding: 18px 24px; }
+header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.brand { font-weight: 800; font-size: 22px; color: #fff; text-decoration: none; }
+.brand span { color: var(--sun); }
+header nav a { color: #fff; margin-left: 18px; font-weight: 600; text-decoration: none; }
+.wrap { max-width: 880px; margin: 0 auto; }
+main { padding: 36px 24px 60px; }
+.hero { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 36px 32px; margin-bottom: 28px; }
+.hero h1 { margin: 0 0 8px; font-size: 40px; line-height: 1.15; }
+.hero h1 span { background: var(--sun); padding: 0 8px; border-radius: 8px; }
+.hero p { margin: 0; font-size: 19px; color: var(--muted); }
+h2 { font-size: 24px; margin: 34px 0 12px; }
+.shows { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; }
+.show { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; }
+.show b { display: block; color: var(--sea); font-size: 18px; margin-bottom: 4px; }
+ol.units { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px 18px 18px 46px; columns: 2; column-gap: 32px; }
+ol.units li { margin: 0 0 6px; break-inside: avoid; }
+.note { border-left: 5px solid var(--terra); background: #fff; padding: 12px 16px; border-radius: 8px; }
+footer { border-top: 1px solid var(--line); padding: 22px 24px; color: var(--muted); font-size: 14px; }
+.policy h1 { font-size: 34px; margin: 0 0 4px; }
+.policy .updated { color: var(--muted); margin-top: 0; }
+.policy h2 { font-size: 21px; margin-top: 28px; }
+.policy ul { padding-left: 22px; }
+@media (max-width: 600px) { .hero h1 { font-size: 30px; } ol.units { columns: 1; } header nav a { margin-left: 0; margin-right: 14px; } }
